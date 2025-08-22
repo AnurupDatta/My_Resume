@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Viewer</title>
+    <style>
+        /* Basic CSS to make the viewer fill the entire page */
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden; /* Prevents scrollbars on the body */
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f2f5; /* A light grey background */
+        }
+        .header {
+            background-color: #ffffff;
+            padding: 1rem 1.5rem;
+            border-bottom: 1px solid #e2e8f0;
+            font-weight: 600;
+            font-size: 1.125rem;
+            color: #1a202c;
+            box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+            z-index: 10;
+        }
+        .iframe-wrapper {
+            flex-grow: 1; /* Allows the wrapper to fill the remaining space */
+            position: relative;
+        }
+        /* The iframe will fill the wrapper */
+        iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none; /* Removes the default border around the iframe */
+        }
+    </style>
+    <!-- Using the Inter font from Google Fonts for a clean look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+            <!-- 
+              This iframe embeds the Google Drive file.
+              The URL is changed from "/view" to "/preview" to make it suitable for embedding.
+            -->
+            <iframe src="https://drive.google.com/file/d/1wyXb2p3WeDuttCUFSZdB_PB2DHK14o9h/preview">
+                Your browser does not support iframes.
+            </iframe>
+        </div>
+    </div>
+
+</body>
+</html>
